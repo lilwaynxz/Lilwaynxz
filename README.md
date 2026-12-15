@@ -1,9 +1,8 @@
 ****
-<img width="736" height="736" alt="Untitled102_20261208190551" src="https://github.com/user-attachments/assets/5be6922b-aaa3-492b-a02c-3367a42f2351" />
+<img width="250" height="250" alt="Untitled115_20261215001101" src="https://github.com/user-attachments/assets/842959dc-f674-4d86-a9d5-bd23e392eab0" />
 
 
 
 
 ****
-
-**KURT DID WHAT ??**
+long wipp ...
