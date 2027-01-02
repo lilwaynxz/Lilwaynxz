@@ -1,6 +1,6 @@
- <p align="center">
-  <img src="https://" alt="✦" />
-</p>
+
+
+
 
  
   
@@ -18,4 +18,4 @@
 
 ****
 
-*[ata](https://lilwaynxz.atabook.org/?page=2)*
+*[ata](https://lilwaynxz.atabook.org/?page=2)<p align="center">*
